@@ -175,6 +175,8 @@ body::after {
 .emoji-float:nth-child(8) { left: 85%; animation-duration: 9s; animation-delay: 7s; font-size: 1.8rem; }
 .emoji-float:nth-child(9) { left: 92%; animation-duration: 14s; animation-delay: 2.5s; }
 .emoji-float:nth-child(10) { left: 48%; animation-duration: 8s; animation-delay: 9s; font-size: 2.2rem; }
+.emoji-float:nth-child(11) { left: 92%; animation-duration: 14s; animation-delay: 2.5s; }
+.emoji-float:nth-child(12) { left: 48%; animation-duration: 8s; animation-delay: 9s; font-size: 2.2rem; }
 
 /* -- NAV -- */
 
@@ -413,6 +415,7 @@ section {
 }
 
 .exhibit-card {
+  cursor: pointer;
   background: var(--card-bg);
   border: 1px solid var(--border);
   padding: 2rem 1.8rem;
@@ -669,7 +672,7 @@ section {
 }
 .quote-context {
   font-family: var(--font-pixel);
-  font-size: 0.42rem;
+  font-size: 0.37rem;
   color: rgba(240, 240, 240, 0.35);
   letter-spacing: 1px;
 }
