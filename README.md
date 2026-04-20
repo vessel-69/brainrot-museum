@@ -39,7 +39,7 @@ A digital preservation project dedicated to the absolute state of the internet i
 
 1. Clone the repo:
    ```bash
-   git clone [https://github.com/vessel-69/brain-rot-museum.git](https://github.com/vessel-69/brain-rot-museum.git)
+   git clone https://github.com/vessel-69/brain-rot-museum.git
    ```
 2. Open `index.html` in your browser.
 3. Prepare to lose brain cells.
@@ -47,4 +47,3 @@ A digital preservation project dedicated to the absolute state of the internet i
 ---
 
 **© 2026 — copyright made by vessel-69**
-```
